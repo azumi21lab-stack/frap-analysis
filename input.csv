@@ -1,0 +1,3 @@
+mass,condition,diameter_px,N,repeat,path
+20kDa,M2C1,26,1,1,data/sample_M2C1_20kDa_26pix_N1_0001_LSM.tif.frames
+500kDa,M2C1,26,1,1,data/sample_M2C1_500kDa_26pix_N1_0001_LSM.tif.frames
